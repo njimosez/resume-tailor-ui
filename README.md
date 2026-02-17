@@ -1,8 +1,6 @@
 # Resume Tailor UI - Project Overview
 
-## 🎉 Project Successfully Created!
-
-A modern, responsive React front-end application for the Resume Tailor API has been created with all requested features.
+ React front-end application for the Resume Tailor API 
 
 ## ✨ Key Features Implemented
 
